@@ -36,7 +36,7 @@ export default function PublicLayout() {
             </div>
             <div>
               <span className="text-base font-semibold tracking-tight text-zinc-100">
-                Table<span className="text-[#d9531e]">Flow</span>
+                Dine<span className="text-[#d9531e]">Plus</span>
               </span>
               <span className="hidden sm:inline-block ml-2 text-[10px] font-mono uppercase tracking-wider px-1.5 py-0.2 rounded bg-[#18181c] border border-[#27272f] text-zinc-400">
                 SaaS
